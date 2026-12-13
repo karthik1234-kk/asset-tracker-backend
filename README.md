@@ -102,5 +102,5 @@ Frontend: `VITE_API_URL`
 
 ## Live links
 - Frontend: _add your deployed URL_
-- Backend: _add your deployed URL_
-- Test admin registration code: _add it here for evaluators_
+- Backend: https://asset-tracker-backend-mpf7.onrender.com
+- Test admin registration code: 123456
