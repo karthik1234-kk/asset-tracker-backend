@@ -90,7 +90,7 @@ To register your own admin, choose role ADMIN and send the `ADMIN_CODE` from `.e
 
 ## 9. Live Links
 * Backend: `https://asset-tracker-backend-mz8f.onrender.com`  (health check: `/api/health`)
-* Frontend: `<add your frontend link here>`
+* Frontend: `https://asset-tracker-frontend-bice.vercel.app`
 * Admin registration code / demo admin login: `123456`
 
 ## 10. Folder Structure
@@ -103,3 +103,4 @@ src/
   scripts/seed.js    optional demo data
   utils/http.js      error helpers
 ```
+
