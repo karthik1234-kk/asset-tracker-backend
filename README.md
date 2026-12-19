@@ -104,7 +104,7 @@ To register your own admin, choose role ADMIN and send the `ADMIN\\\_CODE` from 
 
 \## 10. Live Links
 
-\* Backend API: `https://asset-tracker-backend-1.onrender.com`(Swagger: https://YOUR-SERVICE.onrender.com/swagger-ui.html, health: https://YOUR-SERVICE.onrender.com/api/health)
+\* Backend API: `https://asset-tracker-backend-1.onrender.com`(api/health)
 
 \* Frontend: `asset-tracker-frontend-bice.vercel.app`
 
