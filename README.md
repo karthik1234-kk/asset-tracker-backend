@@ -104,9 +104,9 @@ To register your own admin, choose role ADMIN and send the `ADMIN\\\_CODE` from 
 
 \## 10. Live Links
 
-\* Backend API: `https://asset-tracker-backend-1.onrender.com`(api/health)
+\* Backend API: https://asset-tracker-backend-1.onrender.com(api/health)
 
-\* Frontend: `asset-tracker-frontend-bice.vercel.app`
+\* Frontend: asset-tracker-frontend-bice.vercel.app
 
 \* Admin registration code / demo admin login: 123456
 
